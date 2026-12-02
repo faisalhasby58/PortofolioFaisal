@@ -26,7 +26,7 @@ const education = [
   },
   {
     level: "SMP",
-    school: "Nama SMP Anda",
+    school: "SMPIT BAITUL ILMI",
     major: "Umum",
     period: "2018 – 2021",
     highlight: "Aktif dalam kegiatan ekstrakurikuler dan mulai mengenal dunia komputer.",
