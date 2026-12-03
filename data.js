@@ -17,6 +17,13 @@ const profile = {
 
 const education = [
   {
+    level: "S1",
+    school: "Universitas Nurtanio Bandung",
+    major: "Teknik Informatika",
+    period: "2024 – Sekarang ",
+    highlight: "Aktif mengembangkan proyek pemrograman web dan mikrokontroler (Arduino/ESP8266), berperan di Divisi Eksternal HMIF UNNUR, serta berkontribusi dalam program KKN Tematik edukasi pengelolaan sampah masyarakat.",
+  },
+  {
     level: "SMA",
     school: "Sekolah Indonesia Singapura",
     major: "Ilmu Pengetahuan Sosial (IPS)",
