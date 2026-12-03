@@ -3,13 +3,13 @@
 const profile = {
   name: "Faisal Hasby Nuriansyah Abdullah",
   short: "Faisal Hasby",
-  role: "Pelajar · Calon Developer · Pendaki Gunung",
+  role: "Mahasiswa · Calon Developer · Pendaki Gunung",
   intro:
-    "Lulusan terbaik jurusan IPS Sekolah Indonesia Singapura yang gemar belajar teknologi, aktif berorganisasi, dan menyukai petualangan di alam terbuka.",
+    "Lulusan terbaik jurusan IPS Sekolah Indonesia Singapura yang gemar belajar teknologi, aktif berorganisasi, dan menyukai petualangan di alam terbuka, dan sekarang Mahasiswa Semester 5 jurusan Teknik Informatika di Fakultas Ilmu Komputer dan Informatika Universitas Nurtanio Bandung.",
   photo: "images/profil.jpg",
   domicile: "Indonesia",
   focus: "Mengembangkan kemampuan pemrograman & web",
-  email: "faisal.hasby@email.com",
+  email: "faisalhasby58@email.com",
   instagram: "https://instagram.com/",
   github: "https://github.com/",
   linkedin: "https://linkedin.com/",
@@ -37,7 +37,7 @@ const work = [
   {
     role: "Web Developer (Freelance)",
     org: "Proyek Pribadi",
-    period: "2024 – Sekarang",
+    period: "2025 – Sekarang",
     points: [
       "Membangun website statis dan portofolio responsif.",
       "Mempelajari praktik terbaik desain antarmuka dan performa web.",
